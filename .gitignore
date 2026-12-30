@@ -1,0 +1,13 @@
+# Build output
+/juego
+/*_test
+/obj/*
+!/obj/.gitkeep
+
+# Files written by the game
+/savedata.dat
+/file.log
+
+# Generated documentation
+/doc/html/
+/doc/latex/
